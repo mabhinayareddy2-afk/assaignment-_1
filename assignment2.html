@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Laundry Services</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      overflow: hidden;
+    }
+
+    /* Navbar */
+    .navbar {
+      height: 10vh;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 5vw;
+      background: #ffffff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+      font-size: 15px;
+      color: #555;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .user {
+      background: #e8f2ff;
+      padding: 8px 15px;
+      border-radius: 8px;
+      color: #1e90ff;
+      font-size: 14px;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      padding: 0 5vw;
+    }
+
+    .hero-left {
+      flex: 1;
+    }
+
+    .hero-left h1 {
+      font-size: 42px;
+      line-height: 1.3;
+      color: #3a4a5b;
+    }
+
+    .hero-left h1 span {
+      color: #1e90ff;
+    }
+
+    .hero-left p {
+      margin: 20px 0;
+      font-size: 15px;
+      color: #8a8a8a;
+      max-width: 480px;
+    }
+
+    .hero-left button {
+      padding: 14px 28px;
+      background: #1e90ff;
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .hero-right {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .hero-right img {
+      width: 80%;
+      max-width: 420px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Logo</div>
+
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Services</a>
+      <a href="#">About Us</a>
+      <a href="#">Contact Us</a>
+    </div>
+
+    <div class="user">Username</div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-left">
+      <h1>
+        Revitalize Your <br />
+        Clothes with Expert <br />
+        <span>Laundry Services!</span>
+      </h1>
+
+      <p>
+        From premium dry cleaning to swift wash and fold, we
+        deliver care and convenience. Schedule a pickup and
+        rediscover the freshness of your clothes today!
+      </p>
+
+      <button>Book a service today!</button>
+    </div>
+
+    <div class="hero-right">
+      <img src="https://media.istockphoto.com/id/156396667/vector/cartoon-washing-machine.jpg?s=612x612&w=0&k=20&c=2EryUedJ5uBqo34gXKc46JtoCxxSmtLlKgg4kS2kAy8=" alt="Laundry">
+    </div>
+  </section>
+
+</body>
+</html>
